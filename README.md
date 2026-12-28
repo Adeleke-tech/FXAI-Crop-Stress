@@ -31,7 +31,7 @@ Partitioned into **5 crop stress classes** across 4 operational splits:
 
 ```bash
 # Clone the repository
-git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
+https://github.com/Adeleke-tech/FXAI-Crop-Stress.git
 cd <your-repo-name>
 
 # Install dependencies
